@@ -1,0 +1,12 @@
+import java.util.Scanner;
+public class km
+{
+    public static void main(String[] args) {
+		
+		 Scanner sc= new Scanner(System.in);
+        System.out.printf("enter your value :");
+        float sb1 =sc.nextFloat();
+		float mi=sb1*0.62137
+		
+        System.out.printf(mi);
+		}}
